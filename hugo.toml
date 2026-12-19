@@ -18,7 +18,7 @@ enableRobotsTXT = true
   dateFormat = "2 Jan 2006"
   mainSections = ["essays"]
   inlineCSS = false
-  noindex = true
+  noindex = false
   socialImage = "/images/social-card.png"
 
   [params.subscribe]
