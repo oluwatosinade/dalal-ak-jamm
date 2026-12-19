@@ -72,4 +72,5 @@ enableRobotsTXT = true
 
 [params.analytics]
   googleAnalyticsID = ""
-  googleTagManagerID = ""
+  googleTagManagerID = "GTM-MBVWV3NS"
+
