@@ -1,0 +1,18 @@
+{{- $p := . -}}
+{{- $pillar := partial "pillar.html" $p -}}
+{{- $sub := $p.Params.standfirst | default $p.Description -}}
+{{- $authors := $p.Params.author | default site.Params.author -}}
+{{- $label := $p.Params.kicker | default (humanize $p.Params.pillar) | default $p.CurrentSection.Title -}}
+<article class="feature pillar-{{ $pillar }}">
+  {{- if $p.Params.image }}
+  <a class="feature__media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "image.html" (dict "page" $p "eager" true "sizes" "(min-width: 980px) 640px, 100vw") }}</a>
+  {{- end }}
+  {{- with $label }}<p class="item__label">{{ . }}</p>{{ end }}
+  <h2 class="feature__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+  {{- with $sub }}<p class="feature__sub">{{ . | plainify }}</p>{{ end }}
+  <p class="item__meta">
+    {{- with $authors }}<span class="item__author">{{ delimit (cond (reflect.IsSlice .) . (slice .)) ", " }}</span>{{ end -}}
+    <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format (site.Params.dateFormat | default "2 Jan 2006") }}</time>
+    <span>{{ $p.ReadingTime }} min read</span>
+  </p>
+</article>

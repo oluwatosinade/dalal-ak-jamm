@@ -1,0 +1,11 @@
+services:
+  hugo:
+    image: hugomods/hugo:non-root-0.158.0
+    container_name: publication-hugo
+    command: server -D --bind 0.0.0.0
+    ports:
+      - "1313:1313"
+    volumes:
+      - ./:/src
+      - ./cache:/tmp/hugo_cache
+    restart: unless-stopped

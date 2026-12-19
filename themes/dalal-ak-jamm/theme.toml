@@ -1,0 +1,10 @@
+name = "Dalal ak jàmm"
+license = "MIT"
+description = "A lightweight, zero-JavaScript Hugo theme for Dalal ak jàmm, a publication on West African trade and industrial policy."
+tags = ["blog", "news", "magazine", "responsive", "dark mode", "minimal", "no javascript"]
+features = ["responsive", "dark mode", "image processing", "pagination", "RSS", "no JavaScript"]
+min_version = "0.146.0"
+
+[author]
+  name = "Oluwatosin Adeshokan"
+  homepage = "https://dalalakjmm.substack.com/"

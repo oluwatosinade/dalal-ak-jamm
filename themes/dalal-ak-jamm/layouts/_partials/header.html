@@ -1,0 +1,25 @@
+<a class="skip" href="#content">Skip to main content</a>
+{{- $sub := site.Params.subscribe -}}
+<header class="site-head">
+  <div class="wrap site-head__bar">
+    <div class="site-head__id">
+      <a class="site-head__name" href="{{ "/" | relURL }}">
+        {{- with site.Params.logo }}<img src="{{ . | relURL }}" alt="{{ site.Title }}" height="40">{{ else }}{{ site.Title }}{{ end -}}
+      </a>
+      {{- with site.Params.tagline }}<p class="site-head__tag">{{ . }}</p>{{ end }}
+    </div>
+    {{- with $sub }}{{ with .url | default .action }}<a class="btn" href="{{ . }}">Subscribe</a>{{ end }}{{ end }}
+  </div>
+  {{- with site.Menus.main }}
+  <nav class="nav" aria-label="Sections">
+    <div class="wrap">
+      <ul>
+        {{- range . }}
+        {{- $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+        <li><a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+  </nav>
+  {{- end }}
+</header>

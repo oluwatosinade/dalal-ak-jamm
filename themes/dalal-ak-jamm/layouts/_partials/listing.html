@@ -1,0 +1,18 @@
+{{- $pillar := partial "pillar.html" . -}}
+<div class="layout pillar-{{ $pillar }}">
+  <div class="feed">
+    <header class="page-head">
+      <h1>{{ .Title }}</h1>
+      {{- with .Description }}<p>{{ . }}</p>{{ end }}
+      {{- with .Content }}<div class="page-head__text">{{ . }}</div>{{ end }}
+    </header>
+    {{- $pager := .Paginate .Pages }}
+    {{- if $pager.Pages }}
+    <div class="items">{{ range $pager.Pages }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
+    {{- else }}
+    <p class="empty">Nothing has been published here yet.</p>
+    {{- end }}
+    {{ partial "pagination.html" $pager }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>

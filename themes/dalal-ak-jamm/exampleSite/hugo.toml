@@ -1,0 +1,72 @@
+baseURL = "https://example.org/"
+locale = "en-GB"
+title = "Dalal ak jàmm"
+theme = "dalal-ak-jamm"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
+
+[taxonomies]
+  tag = "tags"
+
+[params]
+  tagline = "Trade, industry and the political economy of West Africa"
+  description = "Honest thinking about trade, industrial policy and the political economy of West Africa."
+  author = "Oluwatosin Adeshokan"
+  dateFormat = "2 Jan 2006"
+  mainSections = ["news", "opinion", "sport", "culture", "lifestyle"]
+  inlineCSS = false
+
+  # Shown in the sidebar and as the Subscribe button. Use `url` for a simple button
+  # (for example your Substack link), or `action` for an email form.
+  [params.subscribe]
+    heading = "Get new posts by email"
+    text = "One email when something new is published. No spam, unsubscribe any time."
+    url = "https://dalalakjmm.substack.com/subscribe"
+    # action = "https://example.substack.com/subscribe"   # shows an email field instead
+    # method = "get"
+    # emailField = "email"
+
+  [params.about]
+    name = "Oluwatosin Adeshokan"
+    bio = "Economist writing about trade and industrial policy. Journalist and strategist working across West and Sub-Saharan Africa."
+    link = "/about/"
+    # image = "/img/avatar.jpg"
+  # logo = "/img/logo.svg"
+  # favicon = "/favicon.svg"
+  # copyright = "© 2026 Dalal ak jàmm"
+
+[[menus.main]]
+  name = "News"
+  pageRef = "/news"
+  weight = 10
+[[menus.main]]
+  name = "Opinion"
+  pageRef = "/opinion"
+  weight = 20
+[[menus.main]]
+  name = "Sport"
+  pageRef = "/sport"
+  weight = 30
+[[menus.main]]
+  name = "Culture"
+  pageRef = "/culture"
+  weight = 40
+[[menus.main]]
+  name = "Lifestyle"
+  pageRef = "/lifestyle"
+  weight = 50
+
+[[menus.footer]]
+  name = "About"
+  pageRef = "/about"
+  weight = 10
+[[menus.footer]]
+  name = "Topics"
+  pageRef = "/tags"
+  weight = 20
+[[menus.footer]]
+  name = "RSS"
+  url = "/index.xml"
+  weight = 30

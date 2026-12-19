@@ -1,0 +1,17 @@
+# Hugo generated files
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# Cache
+/cache/
+
+# Archives
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+old-layouts/

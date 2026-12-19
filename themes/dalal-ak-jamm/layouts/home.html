@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $sections := site.Params.mainSections | default (slice "news") -}}
+{{- $pages := where site.RegularPages "Section" "in" $sections -}}
+{{- $featured := where $pages "Params.featured" true -}}
+{{- $lead := index ($featured | default $pages) 0 -}}
+<div class="layout">
+  <div class="feed">
+    {{- if $lead }}
+    {{- $rest := where $pages "Permalink" "ne" $lead.Permalink }}
+    {{- $pager := .Paginate $rest }}
+    {{- if eq $pager.PageNumber 1 }}{{ partial "feature.html" $lead }}{{ end }}
+    <div class="items">{{ range $pager.Pages }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
+    {{ partial "pagination.html" $pager }}
+    {{- else }}
+    <p class="empty">No posts yet. Add content under <code>content/news/</code> to get started.</p>
+    {{- end }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

@@ -1,0 +1,85 @@
+{{ define "main" }}
+{{- $pillar := partial "pillar.html" . -}}
+{{- $label := .Params.kicker | default (humanize .Params.pillar) | default .CurrentSection.Title -}}
+{{- $authors := slice -}}
+{{- if not .Params.hideAuthor -}}
+  {{- $authors = .Params.author | default site.Params.author -}}
+{{- end -}}
+{{- $authorList := slice -}}{{- with $authors }}{{ $authorList = cond (reflect.IsSlice .) . (slice .) }}{{ end -}}
+<article class="article pillar-{{ $pillar }}{{ if .Params.dropcap }} has-dropcap{{ end }}">
+  <header class="article__head">
+    {{- with $label }}<p class="article__label">{{ . }}</p>{{ end }}
+    <h1 class="article__title">{{ .Title }}</h1>
+    {{- with .Params.standfirst | default .Description }}<p class="article__standfirst">{{ . }}</p>{{ end }}
+    {{- with .Params.series }}
+    <p class="article__series">
+      Part of
+      {{- range $i, $name := . }}
+        {{- with site.GetPage (printf "/series/%s" (urlize $name)) }}
+          <a href="{{ .RelPermalink }}">{{ $name }}</a>
+        {{- end }}
+      {{- end }}
+    </p>
+    {{- end }}
+    {{- if or (not .Params.hideAuthor) (not .Params.hideDate) }}
+    <div class="byline">
+      {{- with $authorList }}<div class="avatar" aria-hidden="true">{{ substr (index . 0) 0 1 }}</div>{{ end }}
+      <div>
+        {{- with $authorList }}<p class="byline__name"><a href="{{ site.Params.about.linkedin }}" target="_blank" rel="noopener noreferrer">{{ delimit . ", " }}</a></p>{{ end }}
+        {{- if not .Params.hideDate }}
+        <p class="byline__meta"><time datetime="{{ $.Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ $.Date.Format (site.Params.dateFormat | default "2 Jan 2006") }}</time>{{ if not .Params.hideReadingTime }}<span>{{ .ReadingTime }} min read</span>{{ end }}</p>
+        {{- end }}
+      </div>
+    </div>
+    {{- end }}
+  </header>
+
+  {{- if eq .Section "essays" }}{{ partial "share.html" . }}{{ end }}
+
+  {{- if .Params.image }}
+  <figure class="article__lead">
+    <div class="article__img">{{ partial "image.html" (dict "page" . "eager" true "sizes" "(min-width: 980px) 864px, 100vw") }}</div>
+    {{- with (or .Params.image_caption .Params.image_credit) }}
+    <figcaption>{{ $.Params.image_caption }}{{ with $.Params.image_credit }} <span class="credit">Photograph: {{ . }}</span>{{ end }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- end }}
+
+  <div class="prose">{{ .Content }}</div>
+
+  {{- if eq .Section "essays" }}{{ partial "share.html" . }}{{ end }}
+
+  {{- if eq .Section "series" }}
+    {{- $seriesArticles := where site.RegularPages "Params.series" "intersect" (slice .Title) }}
+    <section class="more" aria-labelledby="series-articles">
+      <h2 id="series-articles">Essays in this series</h2>
+      {{- if $seriesArticles }}
+        <div class="items">
+          {{- range sort $seriesArticles "Date" "desc" }}
+            {{ partial "post-item.html" (dict "page" .) }}
+          {{- end }}
+        </div>
+      {{- else }}
+        <p>New essays in this series will appear here.</p>
+      {{- end }}
+    </section>
+  {{- end }}
+
+  <footer class="article__foot">
+    {{- with .GetTerms "tags" }}
+    <ul class="pills">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+    {{- end }}
+    {{ partial "subscribe.html" (dict "id" "subscribe-end" "compact" false) }}
+  </footer>
+</article>
+
+{{- $related := first 3 (site.RegularPages.Related .) }}
+{{- if $related }}
+<section class="more" aria-labelledby="more-h">
+  <h2 id="more-h">Keep reading</h2>
+  <div class="items">{{ range $related }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
+</section>
+{{- end }}
+
+
+{{ end }}

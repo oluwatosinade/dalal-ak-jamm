@@ -1,0 +1,75 @@
+baseURL = "http://192.168.88.11:1313/"
+languageCode = "en-GB"
+defaultContentLanguage = "en-gb"
+title = "Dalal ak jàmm"
+theme = "dalal-ak-jamm"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 12
+
+[taxonomies]
+  tag = "tags"
+
+[params]
+  tagline = "Trade, industry and the political economy of West Africa"
+  description = "Honest thinking about trade, industrial policy and the political economy of West Africa."
+  author = "Oluwatosin Adeshokan"
+  dateFormat = "2 Jan 2006"
+  mainSections = ["essays"]
+  inlineCSS = false
+  noindex = true
+  socialImage = "/images/social-card.png"
+
+  [params.subscribe]
+    heading = "Get new posts by email"
+    text = "Thanks for reading Dalal ak jàmm. Subscribe for free to receive new posts."
+    url = "https://dalalakjmm.substack.com/subscribe"
+
+  [params.about]
+    name = "Oluwatosin Adeshokan"
+    bio = "Economist writing about trade and industrial policy."
+    link = "/about/"
+    linkedin = "https://www.linkedin.com/in/oluwatosin-adeshokan"
+
+[[menus.main]]
+  name = "Economics"
+  pageRef = "/economics"
+  weight = 10
+[[menus.main]]
+  name = "Trade"
+  pageRef = "/trade"
+  weight = 20
+[[menus.main]]
+  name = "Industry"
+  pageRef = "/industry"
+  weight = 30
+[[menus.main]]
+  name = "Political Economy"
+  pageRef = "/political-economy"
+  weight = 40
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 5
+
+[[menus.footer]]
+  name = "Series"
+  pageRef = "/series"
+  weight = 10
+[[menus.footer]]
+  name = "About"
+  pageRef = "/about"
+  weight = 20
+[[menus.footer]]
+  name = "RSS"
+  url = "/index.xml"
+  weight = 30
+
+[permalinks]
+  essays = "/:year/:month/:slug/"
+
+[params.analytics]
+  googleAnalyticsID = ""
+  googleTagManagerID = ""

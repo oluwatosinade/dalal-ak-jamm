@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ $pillar := .Params.pillar | default .Section }}
+{{ $articles := where site.RegularPages "Params.pillar" $pillar }}
+<div class="layout">
+  <div class="feed">
+    <header class="section-head pillar-{{ $pillar }}">
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    </header>
+    {{ if $articles }}
+      <div class="items">
+        {{ range sort $articles "Date" "desc" }}
+          {{ partial "post-item.html" (dict "page" .) }}
+        {{ end }}
+      </div>
+    {{ else }}
+      <p class="empty">Articles in this pillar will appear here.</p>
+    {{ end }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

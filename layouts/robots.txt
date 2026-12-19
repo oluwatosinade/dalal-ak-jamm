@@ -1,0 +1,9 @@
+{{- if site.Params.noindex }}
+User-agent: *
+Disallow: /
+{{- else }}
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{- end }}

@@ -1,0 +1,31 @@
+<figure class="editorial-figure">
+  <img
+    src="{{ .Get "src" }}"
+    alt="{{ .Get "alt" | default "" }}"
+    loading="lazy"
+    decoding="async"
+  >
+  {{- if or (.Get "caption") (.Get "photographer") }}
+  <figcaption class="image-caption">
+    {{- with .Get "caption" }}
+      {{ . }}
+    {{- end }}
+    {{- with .Get "photographer" }}
+      Photo by
+      {{- if $.Get "photographerURL" }}
+        <a href="{{ $.Get "photographerURL" }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>
+      {{- else }}
+        {{ . }}
+      {{- end }}
+    {{- end }}
+    {{- with .Get "source" }}
+      {{- if $.Get "photographer" }} on {{ end }}
+      {{- if $.Get "sourceURL" }}
+        <a href="{{ $.Get "sourceURL" }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>
+      {{- else }}
+        {{ . }}
+      {{- end }}
+    {{- end }}
+  </figcaption>
+  {{- end }}
+</figure>

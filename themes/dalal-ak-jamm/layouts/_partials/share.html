@@ -1,0 +1,31 @@
+{{- $title := printf "%s | %s" .Title site.Title -}}
+{{- $url := .Permalink -}}
+{{- $text := printf "%s\n%s" $title $url -}}
+
+<nav class="share" aria-label="Share this article">
+  <span class="share__label">Share</span>
+
+  <a href="https://api.whatsapp.com/send?text={{ $text | urlquery }}"
+     target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url | urlquery }}"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+  <a href="https://twitter.com/intent/tweet?text={{ $title | urlquery }}&url={{ $url | urlquery }}"
+     target="_blank" rel="noopener noreferrer">X</a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ $url | urlquery }}"
+     target="_blank" rel="noopener noreferrer">Facebook</a>
+
+  <a href="mailto:?subject={{ $title | urlquery }}&body={{ $text | urlquery }}">Email</a>
+
+  <button type="button" class="share__copy" data-share-copy="{{ $url }}">
+    Copy link
+  </button>
+
+  <button type="button" class="share__native"
+          data-share-title="{{ $title }}"
+          data-share-url="{{ $url }}">
+    Share
+  </button>
+</nav>
