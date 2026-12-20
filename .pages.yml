@@ -8,46 +8,78 @@ content:
     type: collection
     path: content/essays
     filename: '{primary}.md'
+
     view:
       fields: [title, date, pillar, featured, draft]
       default:
         sort: date
         order: desc
+
     fields:
       - name: title
+        label: Article title
         type: string
         required: true
 
+      - name: seo_title
+        label: SEO title
+        type: string
+        description: Search and social title. Leave blank to use the article title.
+
       - name: date
+        label: Publication date
         type: date
         required: true
 
       - name: draft
+        label: Draft
         type: boolean
         default: true
 
       - name: pillar
-        type: string
-
-      - name: categories
-        type: string
-        list: true
+        label: Editorial pillar
+        type: select
+        required: true
+        options:
+          values:
+            - name: economics
+              label: Economics
+            - name: trade
+              label: Trade
+            - name: industry
+              label: Industry
+            - name: political-economy
+              label: Political Economy
 
       - name: series
-        type: string
-        list: true
+        label: Series
+        type: select
+        options:
+          multiple: true
+          values:
+            - Connecting ECOWAS
 
       - name: description
+        label: Article description
         type: text
+        description: Editorial summary used for article previews.
+
+      - name: seo_description
+        label: SEO description
+        type: text
+        description: Search-result description. Aim for approximately 150 to 160 characters.
 
       - name: image
+        label: Featured image
         type: image
 
       - name: featured
+        label: Featured article
         type: boolean
         default: false
 
       - name: body
+        label: Article body
         type: rich-text
         options:
           preserve:
