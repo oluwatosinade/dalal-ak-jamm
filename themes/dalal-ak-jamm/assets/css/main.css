@@ -431,3 +431,37 @@ cat > layouts/_shortcodes/figure.html <<'EOF'
     display: inline-block;
   }
 }
+
+/* Featured image attribution */
+.article__image-credit {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  margin-top: 0 !important;
+  padding: .75rem 1rem;
+  border: 1px solid var(--rule);
+  border-top: 0;
+  border-radius: 0 0 6px 6px;
+  background: var(--bg-alt);
+  font-size: .8125rem;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+
+.article__image-caption {
+  color: var(--ink-2);
+}
+
+.article__image-credit .credit {
+  font-size: .75rem;
+}
+
+.article__image-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.article__image-credit a:hover {
+  color: var(--link);
+}

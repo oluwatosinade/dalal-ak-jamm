@@ -39,8 +39,22 @@
   {{- if .Params.image }}
   <figure class="article__lead">
     <div class="article__img">{{ partial "image.html" (dict "page" . "eager" true "sizes" "(min-width: 980px) 864px, 100vw") }}</div>
-    {{- with (or .Params.image_caption .Params.image_credit) }}
-    <figcaption>{{ $.Params.image_caption }}{{ with $.Params.image_credit }} <span class="credit">Photograph: {{ . }}</span>{{ end }}</figcaption>
+    {{- if or .Params.image_caption .Params.image_credit }}
+    <figcaption class="article__image-credit">
+      {{- with .Params.image_caption }}
+      <span class="article__image-caption">{{ . }}</span>
+      {{- end }}
+      {{- with .Params.image_credit }}
+      <span class="credit">
+        Photograph:
+        {{- if $.Params.image_credit_url }}
+          <a href="{{ $.Params.image_credit_url }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>
+        {{- else }}
+          {{ . }}
+        {{- end }}
+      </span>
+      {{- end }}
+    </figcaption>
     {{- end }}
   </figure>
   {{- end }}
