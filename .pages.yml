@@ -73,6 +73,22 @@ content:
         label: Featured image
         type: image
 
+      - name: image_caption
+        label: Image caption
+        type: text
+        description: Optional description displayed beneath the featured image.
+
+      - name: image_credit
+        label: Image credit
+        type: string
+        description: Photographer, copyright holder or image provider.
+
+      - name: image_credit_url
+        label: Image credit link
+        type: string
+        description: Optional URL linking to the photographer or original image source.
+
+
       - name: featured
         label: Featured article
         type: boolean
