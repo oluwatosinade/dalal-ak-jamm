@@ -1,9 +1,9 @@
 ---
+url: /936230/ghana-nigeria-lithium-export-ban-why-it-may-fail/
 title: Ghana & Nigeria Announcing Raw Lithium Bans Is the Easy Part
 seo_title: "Ghana & Nigeria Lithium Export Ban: Why It May Fail"
 date: 2026-12-20
 draft: false
-url: /936230/ghana-nigeria-lithium-export-ban-why-it-may-fail/
 pillar: trade
 series: []
 description: >-
@@ -15,6 +15,9 @@ seo_description: >-
   Ghana and Nigeria want to process lithium at home. Weak market leverage,
   unreliable power and murky ownership could undermine the export bans.
 image: /images/miningwatch-portugal-YG0qc-e6hgg-unsplash.jpg
+image_caption: Open-pit quarry at Mina de Lousas, Boticas, Portugal
+image_credit: MiningWatch Portugal
+image_credit_url: https://unsplash.com/photos/a-large-truck-driving-down-a-dirt-road-YG0qc-e6hgg
 featured: true
 ---
 In July of 2023, [Ghana’s government formalised its Green Minerals policy](https://www.bloomberg.com/news/articles/2023-08-07/ghana-approves-green-minerals-policy-to-tap-into-trillion-dollar-lithium-market), declaring that no lithium extracted from the country would leave the country unprocessed. This landmark legislation is a part of a [new wave of African legislation that is to force value addition to happen on the continent](https://borgenproject.org/banning-mineral-exports/) which is expected to create more jobs and eventually lead to a sustained industrialisation. The Ewoyaa deposit in Ghana’s central region is one of [Africa’s largest identified lithium sites](https://www.wrforum.org/news/ewoyaa-lithium-project/) is about to begin commercial production and the central government in Accra is looking to use this opportunity as its springboard. Nigeria had already announced [restrictions on raw lithium exports from its deposits in Kogi, Kwara and Nassarawa](https://tribuneonlineng.com/nigeria-will-no-longer-export-raw-minerals-without-local-processing-fg/). For both West African governments, the era of being an extractive economy while someone else captures the margin is over. 
