@@ -27,6 +27,9 @@
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc | truncate 160 }}">
 <link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+{{- end }}
 
 {{- if site.Params.noindex }}
 <meta name="robots" content="noindex, nofollow">

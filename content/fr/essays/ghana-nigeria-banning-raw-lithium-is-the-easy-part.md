@@ -1,7 +1,7 @@
 ---
 translationKey: ghana-nigeria-lithium-export-ban
 aliases:
-  - /fr/2026/12/interdire-exportations-lithium-brut-ghana-nigeria/
+  - /2026/12/interdire-exportations-lithium-brut-ghana-nigeria/
 url: /fr/936230/interdire-exportations-lithium-brut-ghana-nigeria/
 title: "Interdire les exportations de lithium brut : le plus facile pour le Ghana et le Nigeria"
 seo_title: "Ghana et Nigeria : pourquoi les interdictions d'exportation du lithium pourraient échouer"

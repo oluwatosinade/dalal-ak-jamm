@@ -5,7 +5,7 @@ title: "Des esprits brillants, une logique défaillante"
 date: 2026-06-01T22:44:35.127Z
 draft: false
 aliases:
-  - /fr/2026/06/des-esprits-brillants-une-logique-defaillante/
+  - /2026/06/des-esprits-brillants-une-logique-defaillante/
 url: /fr/207948/des-esprits-brillants-une-logique-defaillante/
 categories:
   - Économie

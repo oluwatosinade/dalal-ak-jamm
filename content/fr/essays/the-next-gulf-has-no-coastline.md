@@ -4,7 +4,7 @@ title: "Le prochain Golfe n'a pas de littoral"
 date: 2026-10-30T16:48:49.074Z
 draft: false
 aliases:
-  - /fr/2026/10/le-prochain-golfe-na-pas-de-littoral/
+  - /2026/10/le-prochain-golfe-na-pas-de-littoral/
 url: /fr/845438/le-prochain-golfe-na-pas-de-littoral/
 pillar: economics
 categories:

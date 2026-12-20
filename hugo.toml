@@ -53,7 +53,6 @@ enableRobotsTXT = true
       linkedin = "https://www.linkedin.com/in/oluwatosin-adeshokan"
 
 [languages.fr]
-  contentDir = "content/fr"
   languageCode = "fr-FR"
   languageName = "Français"
   weight = 2
@@ -157,3 +156,23 @@ enableRobotsTXT = true
   name = "RSS"
   url = "/fr/index.xml"
   weight = 30
+
+
+# LANGUAGE-SPECIFIC CONTENT MOUNTS
+
+[module]
+
+[[module.mounts]]
+  source = "content"
+  target = "content"
+  files = ["! fr/**"]
+
+  [module.mounts.sites.matrix]
+    languages = "en-gb"
+
+[[module.mounts]]
+  source = "content/fr"
+  target = "content"
+
+  [module.mounts.sites.matrix]
+    languages = "fr"
