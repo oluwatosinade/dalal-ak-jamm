@@ -11,7 +11,7 @@
   <h2 class="feature__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
   {{- with $sub }}<p class="feature__sub">{{ . | plainify }}</p>{{ end }}
   <p class="item__meta">
-    {{- with $authors }}<span class="item__author">{{ delimit (cond (reflect.IsSlice .) . (slice .)) ", " }}</span>{{ end -}}
+    {{- with $authors }}<span class="item__author"><a href="{{ site.Params.about.linkedin }}" target="_blank" rel="noopener noreferrer">{{ delimit (cond (reflect.IsSlice .) . (slice .)) ", " }}</a></span>{{ end -}}
     <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format (site.Params.dateFormat | default "2 Jan 2006") }}</time>
     <span>{{ $p.ReadingTime }} {{ i18n "minRead" }}</span>
   </p>

@@ -1,14 +1,4 @@
 <aside class="sidebar" aria-label="{{ i18n "aboutPublication" }}">
-  {{- with site.Params.about }}
-  <section class="about">
-    <div class="avatar" aria-hidden="true">{{ with .image }}<img src="{{ . | relURL }}" alt="">{{ else }}{{ substr (.name | default site.Title) 0 1 }}{{ end }}</div>
-    <div>
-      <h2 class="about__name">{{ .name | default site.Title }}</h2>
-      {{- with .bio }}<p class="about__bio">{{ . }}</p>{{ end }}
-      {{- with .link }}<p class="about__bio"><a href="{{ . }}">{{ i18n "moreAbout" }}</a></p>{{ end }}
-    </div>
-  </section>
-  {{- end }}
   {{ partial "subscribe.html" (dict "id" "subscribe-side" "compact" true) }}
   {{- with site.Taxonomies.tags }}
   <section class="topics" aria-labelledby="topics-h">
