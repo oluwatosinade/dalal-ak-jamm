@@ -8,19 +8,10 @@ categories:
 series:
   - Connecting ECOWAS
 description: "Why West Africa’s interior belt, not its ports, is the next centre of economic gravity, and how African-owned infrastructure and a Corridor Authority can build it"
-image: "https://substack-post-media.s3.amazonaws.com/public/images/73b55461-9539-4837-b427-9a1af3a1d709_4032x3024.jpeg"
+image: "/images/article-image-1.webp"
 featured: true
 pillar: economics
 ---
-{{< figure
-  src="https://substack-post-media.s3.amazonaws.com/public/images/73b55461-9539-4837-b427-9a1af3a1d709_4032x3024.jpeg"
-  alt="A long empty street with a sky background"
-  photographer="Marou Bamba"
-  photographerURL="https://unsplash.com/@maroubamba"
-  source="Unsplash"
-  sourceURL="https://unsplash.com/photos/a-long-empty-street-with-a-sky-background-4j3PI4MF43A"
->}}
-
 ###### This essay is part of **[Connecting ECOWAS](https://dalalakjmm.substack.com/p/connecting-ecowas)**, a series on how West Africa’s economies can be joined by infrastructure, institutions and ownership.
 
 ---

@@ -7,11 +7,9 @@ categories:
   - Economics
   - Politics & Institutions
 description: "How Nigeria keeps selecting the wrong Ministers"
-image: "https://substack-post-media.s3.amazonaws.com/public/images/271640e2-92b4-4b7f-ae19-6fd19a65cda3_2752x1536.png"
+image: "/images/article-image-2.webp"
 featured: false
 ---
-[![](https://substack-post-media.s3.amazonaws.com/public/images/271640e2-92b4-4b7f-ae19-6fd19a65cda3_2752x1536.png)](https://substackcdn.com/image/fetch/$s_!UAhp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271640e2-92b4-4b7f-ae19-6fd19a65cda3_2752x1536.png)
-
 Nigeria has a new finance minister. He is as brilliant as they come. That is not a problem.
 
 Taiwo Oyedele is arriving in the Ministry of Finance as the most technically accomplished tax architect Nigeria has ever appointed to this role. His command of domestic resource mobilisation, fiscal compliance architecture and the complicated machinery that is Nigeria’s revenue law is by any serious measure, exceptional. Wale Edun, his predecessor, was equally formidable. He is a seasoned Neoclassical Diplomat, fluent in *sovereign debt restructuring, foreign direct investment,* and the choreography needed to keep Nigeria visible to the international capital markets. Oyedele & Edun, both brilliant. Both have had distinguished careers. And yet, if we are to take them together, their successive appointments reveal a structural failure of economic imagination that nobody’s competence can resolve.
