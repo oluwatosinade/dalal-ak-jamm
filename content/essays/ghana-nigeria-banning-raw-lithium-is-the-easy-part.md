@@ -1,5 +1,5 @@
 ---
-title: Ghana & Nigeria Banning Raw Lithium Is the Easy Part
+title: Ghana & Nigeria Announcing Raw Lithium Bans Is the Easy Part
 seo_title: "Ghana & Nigeria Lithium Export Ban: Why It May Fail"
 date: 2026-12-20
 draft: false
