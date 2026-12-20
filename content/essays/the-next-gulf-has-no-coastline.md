@@ -1,21 +1,20 @@
 ---
-title: "The Next Gulf Has No Coastline"
+title: The Next Gulf Has No Coastline
 date: 2026-10-30T16:48:49.074Z
 draft: false
+pillar: economics
 categories:
   - Africa & Integration
   - Economics
 series:
   - Connecting ECOWAS
-description: "Why West Africa’s interior belt, not its ports, is the next centre of economic gravity, and how African-owned infrastructure and a Corridor Authority can build it"
-image: "/images/article-image-1.webp"
+description: >-
+  Why West Africa’s interior belt, not its ports, is the next centre of economic
+  gravity, and how African-owned infrastructure and a Corridor Authority can
+  build it
+image: /images/article-image-1.webp
 featured: true
-pillar: economics
 ---
-###### This essay is part of **[Connecting ECOWAS](https://dalalakjmm.substack.com/p/connecting-ecowas)**, a series on how West Africa’s economies can be joined by infrastructure, institutions and ownership.
-
----
-
 ###### **THE SHORT VERSION**
 
 ###### *For the reader who is already late.*
@@ -35,8 +34,6 @@ pillar: economics
 The world, especially private capital, is looking for the new Gulf; the new global center of economic gravity. The consensus answer is tilting towards Southeast Asia. It is home to Vietnam’s manufacturing corridors, Indonesia’s consumer market and the ASEAN integration that binds all of this together. While it is still a few years away, the conflict in the Middle East has demystified the Gulf and its many perks. The allure of safety, easy business and a premium lifestyle in cities built from sand and petrodollars in one generation has all but disappeared. The premise of the Gulf is its eventual lack of workability; foundational fragility. The Gulf is made of thin demographics, climate stress and imported technology which works on the imported labour that built the tech running the entire thing. Despite being spectacular, we are seeing in real time that it is not durable or as safe as it has been touted as.
 
 The next iteration of any center of global economic gravity will need to solve for durability even as it is being built. But what does durability look like and how will it be built? Has there ever been a geographical accident that aligned with deliberate policy to make for an accidental miracle? How will that be replicated? Are there any places in the world where neglect might just have preserved its potential and not destroyed it?
-
-Thanks for reading Dalal ak jàmm! Subscribe for free to receive new posts and support my work.
 
 Yes. West Africa’s Interior, running from Nigeria to Cote d’Ivoire, specifically its middle belt. This middle band has been ignored especially in policy circles whenever assumptions about West Africa are being made. Private and foreign capital might be unable to point out places like Tamale, Parakou, Sokode and Jebba on a map because West Africa’s superstars are Lagos, Accra and Abidjan. It is this very absence of familiarity that is the West African interior band’s advantage.
 
@@ -73,5 +70,3 @@ The next Gulf; the next center of economic gravity will not announce itself in a
 West Africa’s interior band can be that place because there is an agricultural base, there is a known and solvable infrastructural deficit, there is no institution yet and tech hasn’t gotten there yet. Every year as the coastal ceiling hardens and climate change pushes the Sahel downwards, cities in this band are growing without a cohesive hand. This band will eventually become consequential, but, who or what will build it? Who will own the technology? Whose institutions will determine what direction this corridor will take?
 
 I think this question has not been answered yet. ECOWAS’ lack of movement in economically integrating the bloc shows that the question is still open. But this open question will not stay open for long.
-
-Thanks for reading Dalal ak jàmm! Subscribe for free to receive new posts and support my work.
