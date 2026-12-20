@@ -1,3 +1,3 @@
 {{ define "main" }}
-<header class="page-head"><h1>Page not found</h1><p>The page may have moved or never existed. <a href="{{ "/" | relURL }}">Go to the front page</a>.</p></header>
+<header class="page-head"><h1>{{ i18n "pageNotFound" }}</h1><p>{{ i18n "pageNotFoundText" }} <a href="{{ "/" | relLangURL }}">{{ i18n "goHome" }}</a>.</p></header>
 {{ end }}

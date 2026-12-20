@@ -1,4 +1,5 @@
 ---
+translationKey: ghana-nigeria-lithium-export-ban
 url: /936230/ghana-nigeria-lithium-export-ban-why-it-may-fail/
 title: Ghana & Nigeria Announcing Raw Lithium Bans Is the Easy Part
 seo_title: "Ghana & Nigeria Lithium Export Ban: Why It May Fail"

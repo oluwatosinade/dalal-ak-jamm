@@ -95,6 +95,39 @@ main { padding-block: 1.5rem 4rem; }
 .site-head__name img { height: 2.5rem; width: auto; }
 .site-head__tag { margin: .35rem 0 0; font-size: .9375rem; color: var(--ink-3); }
 
+.site-head__actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: none;
+}
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--ink-3);
+  font-size: .875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.language-switch a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.language-switch a:hover,
+.language-switch a[aria-current="page"] {
+  color: var(--link);
+}
+
+.language-switch a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+
 .nav ul { display: flex; gap: 1.5rem; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; }
 .nav ul::-webkit-scrollbar { display: none; }
 .nav li { flex: none; }

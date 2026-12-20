@@ -1,17 +1,47 @@
-<a class="skip" href="#content">Skip to main content</a>
+{{- $page := . -}}
 {{- $sub := site.Params.subscribe -}}
+{{- $enURL := "/" -}}
+{{- $frURL := "/fr/" -}}
+
+{{- if eq site.Language.Lang "en-gb" -}}
+  {{- $enURL = $page.RelPermalink -}}
+{{- else if eq site.Language.Lang "fr" -}}
+  {{- $frURL = $page.RelPermalink -}}
+{{- end -}}
+
+{{- range $page.Translations -}}
+  {{- if and (ne .Language.Lang $page.Language.Lang) (ne .RelPermalink $page.RelPermalink) -}}
+    {{- if eq .Language.Lang "en-gb" -}}
+      {{- $enURL = .RelPermalink -}}
+    {{- else if eq .Language.Lang "fr" -}}
+      {{- $frURL = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<a class="skip" href="#content">{{ i18n "skipToContent" }}</a>
+
 <header class="site-head">
   <div class="wrap site-head__bar">
     <div class="site-head__id">
-      <a class="site-head__name" href="{{ "/" | relURL }}">
+      <a class="site-head__name" href="{{ "/" | relLangURL }}">
         {{- with site.Params.logo }}<img src="{{ . | relURL }}" alt="{{ site.Title }}" height="40">{{ else }}{{ site.Title }}{{ end -}}
       </a>
       {{- with site.Params.tagline }}<p class="site-head__tag">{{ . }}</p>{{ end }}
     </div>
-    {{- with $sub }}{{ with .url | default .action }}<a class="btn" href="{{ . }}">Subscribe</a>{{ end }}{{ end }}
+
+    <div class="site-head__actions">
+      <nav class="language-switch" aria-label="Language">
+        <a href="{{ $enURL }}" lang="en" hreflang="en-GB"{{ if eq site.Language.Lang "en-gb" }} aria-current="page"{{ end }}>EN</a>
+        <span aria-hidden="true">|</span>
+        <a href="{{ $frURL }}" lang="fr" hreflang="fr-FR"{{ if eq site.Language.Lang "fr" }} aria-current="page"{{ end }}>FR</a>
+      </nav>
+      {{- with $sub }}{{ with .url | default .action }}<a class="btn" href="{{ . }}">{{ i18n "subscribe" }}</a>{{ end }}{{ end }}
+    </div>
   </div>
+
   {{- with site.Menus.main }}
-  <nav class="nav" aria-label="Sections">
+  <nav class="nav" aria-label="{{ i18n "sections" }}">
     <div class="wrap">
       <ul>
         {{- range . }}

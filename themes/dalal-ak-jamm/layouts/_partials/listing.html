@@ -10,7 +10,7 @@
     {{- if $pager.Pages }}
     <div class="items">{{ range $pager.Pages }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
     {{- else }}
-    <p class="empty">Nothing has been published here yet.</p>
+    <p class="empty">{{ i18n "nothingPublished" }}</p>
     {{- end }}
     {{ partial "pagination.html" $pager }}
   </div>

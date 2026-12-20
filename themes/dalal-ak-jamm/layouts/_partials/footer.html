@@ -5,9 +5,9 @@
       <p class="footer__legal">{{ site.Params.copyright | default (printf "© %d %s" now.Year site.Title) | safeHTML }}</p>
     </div>
     {{- with site.Menus.footer }}
-    <nav aria-label="Footer"><ul class="footer__links">
+    <nav aria-label="{{ i18n "footer" }}"><ul class="footer__links">
       {{- range . }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
-      <li><a href="#top">Back to top</a></li>
+      <li><a href="#top">{{ i18n "backToTop" }}</a></li>
     </ul></nav>
     {{- end }}
   </div>

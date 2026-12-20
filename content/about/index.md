@@ -1,4 +1,5 @@
 ---
+translationKey: about
 hideDate: true
 hideAuthor: true
 title: "About Dalal ak jàmm"

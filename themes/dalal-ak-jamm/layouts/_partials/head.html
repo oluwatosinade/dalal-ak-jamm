@@ -5,7 +5,11 @@
 
 {{- $title := site.Title -}}
 {{- if .IsHome -}}
-  {{- $title = "Dalal ak jàmm | ECOWAS | Trade & Industrial Policy in West Africa" -}}
+  {{- if eq site.Language.Lang "fr" -}}
+    {{- $title = "Dalal ak jàmm | CEDEAO | Commerce et politique industrielle en Afrique de l'Ouest" -}}
+  {{- else -}}
+    {{- $title = "Dalal ak jàmm | ECOWAS | Trade & Industrial Policy in West Africa" -}}
+  {{- end -}}
 {{- else -}}
   {{- $title = printf "%s | %s" .Title site.Title -}}
 {{- end -}}
@@ -45,7 +49,7 @@
 <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
 <meta property="article:author" content="{{ site.Params.about.name | default site.Params.author }}">
 {{- with .Params.pillar }}
-<meta property="article:section" content="{{ . | humanize }}">
+<meta property="article:section" content="{{ i18n (printf "pillar_%s" .) | default (. | humanize) }}">
 {{- end }}
 {{- end }}
 

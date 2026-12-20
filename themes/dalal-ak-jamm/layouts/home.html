@@ -12,7 +12,7 @@
     <div class="items">{{ range $pager.Pages }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
     {{ partial "pagination.html" $pager }}
     {{- else }}
-    <p class="empty">No posts yet. Add content under <code>content/news/</code> to get started.</p>
+    <p class="empty">{{ i18n "noPosts" }}</p>
     {{- end }}
   </div>
   {{ partial "sidebar.html" . }}

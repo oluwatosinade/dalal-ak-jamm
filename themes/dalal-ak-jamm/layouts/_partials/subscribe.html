@@ -2,16 +2,16 @@
 {{- $s := site.Params.subscribe -}}
 {{- with $s }}{{ if or .url .action }}
 <section class="subscribe{{ if $.compact }} subscribe--compact{{ end }}" aria-labelledby="{{ $.id }}">
-  <h2 id="{{ $.id }}">{{ .heading | default "Get new posts by email" }}</h2>
+  <h2 id="{{ $.id }}">{{ .heading | default (i18n "subscribeHeading") }}</h2>
   {{- with .text }}<p>{{ . }}</p>{{ end }}
   {{- if .action }}
   <form action="{{ .action }}" method="{{ .method | default "post" }}" target="_blank" rel="noopener">
-    <label class="sr-only" for="{{ $.id }}-email">Email address</label>
+    <label class="sr-only" for="{{ $.id }}-email">{{ i18n "emailAddress" }}</label>
     <input id="{{ $.id }}-email" type="email" name="{{ .emailField | default "email" }}" placeholder="you@example.com" autocomplete="email" required>
-    <button class="btn" type="submit">Subscribe</button>
+    <button class="btn" type="submit">{{ i18n "subscribe" }}</button>
   </form>
   {{- else }}
-  <a class="btn" href="{{ .url }}">Subscribe</a>
+  <a class="btn" href="{{ .url }}">{{ i18n "subscribe" }}</a>
   {{- end }}
 </section>
 {{ end }}{{ end -}}

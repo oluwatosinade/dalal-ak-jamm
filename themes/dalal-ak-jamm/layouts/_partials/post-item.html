@@ -3,7 +3,7 @@
 {{- $pillar := partial "pillar.html" $p -}}
 {{- $sub := $p.Params.standfirst | default $p.Description -}}
 {{- $authors := $p.Params.author | default site.Params.author -}}
-{{- $label := $p.Params.kicker | default (humanize $p.Params.pillar) | default $p.CurrentSection.Title -}}
+{{- $label := $p.Params.kicker | default (i18n (printf "pillar_%s" $pillar)) | default $p.CurrentSection.Title -}}
 <article class="item pillar-{{ $pillar }}">
   <div class="item__main">
     {{- with $label }}<p class="item__label">{{ . }}</p>{{ end }}
@@ -12,7 +12,7 @@
     <p class="item__meta">
       {{- with $authors }}<span class="item__author"><a href="{{ site.Params.about.linkedin }}" target="_blank" rel="noopener noreferrer">{{ delimit (cond (reflect.IsSlice .) . (slice .)) ", " }}</a></span>{{ end -}}
       <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format (site.Params.dateFormat | default "2 Jan 2006") }}</time>
-      <span>{{ $p.ReadingTime }} min read</span>
+      <span>{{ $p.ReadingTime }} {{ i18n "minRead" }}</span>
     </p>
   </div>
   {{- if $p.Params.image }}

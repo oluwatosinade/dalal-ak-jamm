@@ -1,8 +1,11 @@
 baseURL = "https://dalalakjamm.com/"
 languageCode = "en-GB"
 defaultContentLanguage = "en-gb"
+defaultContentLanguageInSubdir = false
+
 title = "Dalal ak jàmm"
 theme = "dalal-ak-jamm"
+
 enableRobotsTXT = true
 
 [pagination]
@@ -11,9 +14,10 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
 
+[permalinks]
+  essays = "/:year/:month/:slug/"
+
 [params]
-  tagline = "Trade, industry and the political economy of West Africa"
-  description = "Honest thinking about trade, industrial policy and the political economy of West Africa."
   author = "Oluwatosin Adeshokan"
   dateFormat = "2 Jan 2006"
   mainSections = ["essays"]
@@ -21,56 +25,135 @@ enableRobotsTXT = true
   noindex = false
   socialImage = "/images/social-card.png"
 
-  [params.subscribe]
-    heading = "Get new posts by email"
-    text = "Thanks for reading Dalal ak jàmm. Subscribe for free to receive new posts."
-    url = "https://dalalakjmm.substack.com/subscribe"
+  [params.analytics]
+    googleAnalyticsID = ""
+    googleTagManagerID = "GTM-MBVWV3NS"
 
-  [params.about]
-    name = "Oluwatosin Adeshokan"
-    bio = "Economist writing about trade and industrial policy."
-    link = "/about/"
-    linkedin = "https://www.linkedin.com/in/oluwatosin-adeshokan"
+[languages]
 
-[[menus.main]]
-  name = "Economics"
-  pageRef = "/economics"
-  weight = 10
-[[menus.main]]
-  name = "Trade"
-  pageRef = "/trade"
-  weight = 20
-[[menus.main]]
-  name = "Industry"
-  pageRef = "/industry"
-  weight = 30
-[[menus.main]]
-  name = "Political Economy"
-  pageRef = "/political-economy"
-  weight = 40
+[languages.en-gb]
+  languageCode = "en-GB"
+  languageName = "English"
+  weight = 1
+  title = "Dalal ak jàmm"
 
-[[menus.main]]
+  [languages.en-gb.params]
+    tagline = "Trade, industry and the political economy of West Africa"
+    description = "Honest thinking about trade, industrial policy and the political economy of West Africa."
+
+    [languages.en-gb.params.subscribe]
+      heading = "Get new posts by email"
+      text = "Thanks for reading Dalal ak jàmm. Subscribe for free to receive new posts."
+      url = "https://dalalakjmm.substack.com/subscribe"
+
+    [languages.en-gb.params.about]
+      name = "Oluwatosin Adeshokan"
+      bio = "Economist writing about trade and industrial policy."
+      link = "/about/"
+      linkedin = "https://www.linkedin.com/in/oluwatosin-adeshokan"
+
+[languages.fr]
+  contentDir = "content/fr"
+  languageCode = "fr-FR"
+  languageName = "Français"
+  weight = 2
+  title = "Dalal ak jàmm"
+
+  [languages.fr.params]
+    tagline = "Commerce, industrie et économie politique de l'Afrique de l'Ouest"
+    description = "Une réflexion approfondie sur le commerce, la politique industrielle et l'économie politique de l'Afrique de l'Ouest."
+
+    [languages.fr.params.subscribe]
+      heading = "Recevoir les nouvelles publications"
+      text = "Merci de lire Dalal ak jàmm. Abonnez-vous gratuitement pour recevoir nos nouvelles publications."
+      url = "https://dalalakjmm.substack.com/subscribe"
+
+    [languages.fr.params.about]
+      name = "Oluwatosin Adeshokan"
+      bio = "Économiste spécialisé dans le commerce et la politique industrielle."
+      link = "/fr/a-propos/"
+      linkedin = "https://www.linkedin.com/in/oluwatosin-adeshokan"
+
+# ENGLISH NAVIGATION
+
+[[languages.en-gb.menus.main]]
   name = "About"
   pageRef = "/about"
   weight = 5
 
-[[menus.footer]]
+[[languages.en-gb.menus.main]]
+  name = "Economics"
+  pageRef = "/economics"
+  weight = 10
+
+[[languages.en-gb.menus.main]]
+  name = "Trade"
+  pageRef = "/trade"
+  weight = 20
+
+[[languages.en-gb.menus.main]]
+  name = "Industry"
+  pageRef = "/industry"
+  weight = 30
+
+[[languages.en-gb.menus.main]]
+  name = "Political Economy"
+  pageRef = "/political-economy"
+  weight = 40
+
+[[languages.en-gb.menus.footer]]
   name = "Series"
   pageRef = "/series"
   weight = 10
-[[menus.footer]]
+
+[[languages.en-gb.menus.footer]]
   name = "About"
   pageRef = "/about"
   weight = 20
-[[menus.footer]]
+
+[[languages.en-gb.menus.footer]]
   name = "RSS"
   url = "/index.xml"
   weight = 30
 
-[permalinks]
-  essays = "/:year/:month/:slug/"
+# FRENCH NAVIGATION
 
-[params.analytics]
-  googleAnalyticsID = ""
-  googleTagManagerID = "GTM-MBVWV3NS"
+[[languages.fr.menus.main]]
+  name = "À propos"
+  pageRef = "/a-propos"
+  weight = 5
 
+[[languages.fr.menus.main]]
+  name = "Économie"
+  pageRef = "/economie"
+  weight = 10
+
+[[languages.fr.menus.main]]
+  name = "Commerce"
+  pageRef = "/commerce"
+  weight = 20
+
+[[languages.fr.menus.main]]
+  name = "Industrie"
+  pageRef = "/industrie"
+  weight = 30
+
+[[languages.fr.menus.main]]
+  name = "Économie politique"
+  pageRef = "/economie-politique"
+  weight = 40
+
+[[languages.fr.menus.footer]]
+  name = "À propos"
+  pageRef = "/a-propos"
+  weight = 5
+
+[[languages.fr.menus.footer]]
+  name = "Séries"
+  pageRef = "/series"
+  weight = 10
+
+[[languages.fr.menus.footer]]
+  name = "RSS"
+  url = "/fr/index.xml"
+  weight = 30

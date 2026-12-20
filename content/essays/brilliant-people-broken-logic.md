@@ -1,4 +1,5 @@
 ---
+translationKey: brilliant-people-broken-logic
 pillar: political-economy
 title: "Brilliant People, Broken Logic"
 date: 2026-06-01T22:44:35.127Z

@@ -1,7 +1,7 @@
 {{- with . }}{{ if gt .TotalPages 1 }}
-<nav class="pager" aria-label="Pagination">
-  {{- if .HasPrev }}<a class="pager__prev" href="{{ .Prev.URL }}" rel="prev">Newer</a>{{ else }}<span></span>{{ end }}
-  <span class="pager__count">Page {{ .PageNumber }} of {{ .TotalPages }}</span>
-  {{- if .HasNext }}<a class="pager__next" href="{{ .Next.URL }}" rel="next">Older</a>{{ else }}<span></span>{{ end }}
+<nav class="pager" aria-label="{{ i18n "pagination" }}">
+  {{- if .HasPrev }}<a class="pager__prev" href="{{ .Prev.URL }}" rel="prev">{{ i18n "newer" }}</a>{{ else }}<span></span>{{ end }}
+  <span class="pager__count">{{ i18n "pageOf" }} {{ .PageNumber }} {{ i18n "of" }} {{ .TotalPages }}</span>
+  {{- if .HasNext }}<a class="pager__next" href="{{ .Next.URL }}" rel="next">{{ i18n "older" }}</a>{{ else }}<span></span>{{ end }}
 </nav>
 {{ end }}{{ end -}}

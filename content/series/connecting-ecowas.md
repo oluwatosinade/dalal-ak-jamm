@@ -1,4 +1,5 @@
 ---
+translationKey: connecting-ecowas
 hideDate: true
 hideAuthor: true
 title: "Connecting ECOWAS"

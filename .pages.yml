@@ -2,12 +2,28 @@ media:
   input: assets/images
   output: /images
 
+i18n:
+  default: en-gb
+  locales:
+    - code: en-gb
+      label: English
+    - code: fr
+      label: Français
+
 content:
   - name: essays
     label: Essays
     type: collection
     path: content/essays
     filename: '{primary}.md'
+
+    i18n:
+      scheme: files
+      path:
+        type: folder
+        position: custom
+        after: content
+        default: omit
 
     view:
       fields: [title, date, pillar, featured, draft]
@@ -58,6 +74,7 @@ content:
           multiple: true
           values:
             - Connecting ECOWAS
+            - Relier la CEDEAO
 
       - name: description
         label: Article description

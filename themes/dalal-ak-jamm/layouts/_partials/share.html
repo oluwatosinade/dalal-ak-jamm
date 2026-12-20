@@ -2,8 +2,8 @@
 {{- $url := .Permalink -}}
 {{- $text := printf "%s\n%s" $title $url -}}
 
-<nav class="share" aria-label="Share this article">
-  <span class="share__label">Share</span>
+<nav class="share" aria-label="{{ i18n "shareArticle" }}">
+  <span class="share__label">{{ i18n "share" }}</span>
 
   <a href="https://api.whatsapp.com/send?text={{ $text | urlquery }}"
      target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -20,12 +20,12 @@
   <a href="mailto:?subject={{ $title | urlquery }}&body={{ $text | urlquery }}">Email</a>
 
   <button type="button" class="share__copy" data-share-copy="{{ $url }}">
-    Copy link
+    {{ i18n "copyLink" }}
   </button>
 
   <button type="button" class="share__native"
           data-share-title="{{ $title }}"
           data-share-url="{{ $url }}">
-    Share
+    {{ i18n "share" }}
   </button>
 </nav>
