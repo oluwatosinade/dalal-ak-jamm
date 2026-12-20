@@ -1,20 +1,30 @@
-{{- /* Context: dict "page" Page "eager" bool "sizes" string. Prints an <img> if the page has an `image` param. */ -}}
+{{- /* Context: dict "page" Page "eager" bool "sizes" string. */ -}}
 {{- $page := .page -}}
-{{- $loading := "lazy" -}}{{- if .eager -}}{{- $loading = "eager" -}}{{- end -}}
+{{- $loading := "lazy" -}}
+{{- if .eager -}}{{- $loading = "eager" -}}{{- end -}}
 {{- $sizes := .sizes | default "(min-width: 980px) 30vw, 100vw" -}}
 {{- $alt := $page.Params.image_alt | default "" -}}
 {{- with $page.Params.image -}}
-  {{- $res := $page.Resources.Get . -}}
-  {{- if and $res (eq $res.ResourceType "image") (in (slice "jpeg" "png" "webp") $res.MediaType.SubType) -}}
-    {{- if gt $res.Width 960 -}}
-      {{- $s := $res.Resize "480x" -}}{{- $m := $res.Resize "960x" -}}
-      <img src="{{ $m.RelPermalink }}" srcset="{{ $s.RelPermalink }} 480w, {{ $m.RelPermalink }} 960w" sizes="{{ $sizes }}" width="{{ $m.Width }}" height="{{ $m.Height }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
-    {{- else -}}
-      <img src="{{ $res.RelPermalink }}" width="{{ $res.Width }}" height="{{ $res.Height }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
-    {{- end -}}
-  {{- else if $res -}}
-    <img src="{{ $res.RelPermalink }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
+  {{- $asset := resources.Get (printf "images/%s" (path.Base .)) -}}
+  {{- if and $asset (eq $asset.ResourceType "image") -}}
+    {{- $small := $asset.Resize "320x" -}}
+    {{- $medium := $asset.Resize "640x" -}}
+    {{- $large := $asset.Resize "960x" -}}
+    <img
+      src="{{ $large.RelPermalink }}"
+      srcset="{{ $small.RelPermalink }} 320w, {{ $medium.RelPermalink }} 640w, {{ $large.RelPermalink }} 960w"
+      sizes="{{ $sizes }}"
+      width="{{ $large.Width }}"
+      height="{{ $large.Height }}"
+      alt="{{ $alt }}"
+      loading="{{ $loading }}"
+      decoding="async">
   {{- else -}}
-    <img src="{{ . | relURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
+    {{- $res := $page.Resources.Get . -}}
+    {{- if $res -}}
+      <img src="{{ $res.RelPermalink }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
+    {{- else -}}
+      <img src="{{ . | relURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async">
+    {{- end -}}
   {{- end -}}
 {{- end -}}
