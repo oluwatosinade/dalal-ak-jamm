@@ -4,7 +4,9 @@
 <meta name="color-scheme" content="light dark">
 
 {{- $title := site.Title -}}
-{{- if not .IsHome -}}
+{{- if .IsHome -}}
+  {{- $title = "Dalal ak jàmm | ECOWAS | Trade & Industrial Policy in West Africa" -}}
+{{- else -}}
   {{- $title = printf "%s | %s" .Title site.Title -}}
 {{- end -}}
 
