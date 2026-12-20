@@ -1,12 +1,12 @@
 ---
-title: The Next Gulf Has No Coastline
-date: 2026-10-30T16:48:49.074Z
-draft: false
 url: /845438/the-next-gulf-has-no-coastline/
-pillar: economics
 categories:
   - Africa & Integration
   - Economics
+title: The Next Gulf Has No Coastline
+date: 2026-10-30T16:48:49.074Z
+draft: false
+pillar: economics
 series:
   - Connecting ECOWAS
 description: >-
@@ -14,6 +14,9 @@ description: >-
   gravity, and how African-owned infrastructure and a Corridor Authority can
   build it
 image: /images/article-image-1.webp
+image_caption: a long empty street with a sky background. Stade d'Abidjan, stade d'ebimpe
+image_credit: Marou Bamba
+image_credit_url: https://unsplash.com/photos/a-long-empty-street-with-a-sky-background-4j3PI4MF43A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText
 featured: true
 ---
 ###### **THE SHORT VERSION**
