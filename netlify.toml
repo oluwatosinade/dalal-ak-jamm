@@ -5,3 +5,18 @@
 [build.environment]
   HUGO_VERSION = "0.158.0"
   HUGO_ENV = "production"
+
+[[redirects]]
+  from = "/2026/06/brilliant-people-broken-logic/"
+  to = "/207948/brilliant-people-broken-logic/"
+  status = 301
+
+[[redirects]]
+  from = "/2026/10/the-next-gulf-has-no-coastline/"
+  to = "/845438/the-next-gulf-has-no-coastline/"
+  status = 301
+
+[[redirects]]
+  from = "/2026/12/ghana-nigeria-announcing-raw-lithium-bans-is-the-easy-part/"
+  to = "/936230/ghana-nigeria-lithium-export-ban-why-it-may-fail/"
+  status = 301

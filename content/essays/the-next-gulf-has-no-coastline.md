@@ -2,6 +2,7 @@
 title: The Next Gulf Has No Coastline
 date: 2026-10-30T16:48:49.074Z
 draft: false
+url: /845438/the-next-gulf-has-no-coastline/
 pillar: economics
 categories:
   - Africa & Integration

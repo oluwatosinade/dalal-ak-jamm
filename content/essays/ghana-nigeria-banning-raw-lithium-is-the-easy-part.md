@@ -3,6 +3,7 @@ title: Ghana & Nigeria Announcing Raw Lithium Bans Is the Easy Part
 seo_title: "Ghana & Nigeria Lithium Export Ban: Why It May Fail"
 date: 2026-12-20
 draft: false
+url: /936230/ghana-nigeria-lithium-export-ban-why-it-may-fail/
 pillar: trade
 series: []
 description: >-
