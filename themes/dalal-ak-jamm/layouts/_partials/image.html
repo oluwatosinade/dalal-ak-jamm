@@ -7,9 +7,9 @@
 {{- with $page.Params.image -}}
   {{- $asset := resources.Get (printf "images/%s" (path.Base .)) -}}
   {{- if and $asset (eq $asset.ResourceType "image") -}}
-    {{- $small := $asset.Resize "320x" -}}
-    {{- $medium := $asset.Resize "640x" -}}
-    {{- $large := $asset.Resize "960x" -}}
+    {{- $small := $asset.Resize "320x q70" -}}
+    {{- $medium := $asset.Resize "640x q70" -}}
+    {{- $large := $asset.Resize "960x q70" -}}
     <img
       src="{{ $large.RelPermalink }}"
       srcset="{{ $small.RelPermalink }} 320w, {{ $medium.RelPermalink }} 640w, {{ $large.RelPermalink }} 960w"
@@ -18,6 +18,7 @@
       height="{{ $large.Height }}"
       alt="{{ $alt }}"
       loading="{{ $loading }}"
+      {{- if $.eager }} fetchpriority="high"{{ end }}
       decoding="async">
   {{- else -}}
     {{- $res := $page.Resources.Get . -}}
