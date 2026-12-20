@@ -1,0 +1,58 @@
+media:
+  input: assets/images
+  output: /images
+
+content:
+  - name: essays
+    label: Essays
+    type: collection
+    path: content/essays
+    filename: '{primary}.md'
+    view:
+      fields: [title, date, pillar, featured, draft]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+
+      - name: date
+        type: date
+        required: true
+
+      - name: draft
+        type: boolean
+        default: true
+
+      - name: pillar
+        type: string
+
+      - name: categories
+        type: string
+        list: true
+
+      - name: series
+        type: string
+        list: true
+
+      - name: description
+        type: text
+
+      - name: image
+        type: image
+
+      - name: featured
+        type: boolean
+        default: false
+
+      - name: body
+        type: rich-text
+        options:
+          preserve:
+            - hugo-shortcodes
+
+settings:
+  content:
+    merge: true
