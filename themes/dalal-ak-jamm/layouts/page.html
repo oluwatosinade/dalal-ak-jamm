@@ -23,7 +23,7 @@
       {{- end }}
     {{- if or (not .Params.hideAuthor) (not .Params.hideDate) }}
     <div class="byline">
-      {{- with $authorList }}<div class="avatar" aria-hidden="true">{{ substr (index . 0) 0 1 }}</div>{{ end }}
+      {{- with $authorList }}<div class="avatar" aria-hidden="true"><img src="{{ "images/avatar.png" | relURL }}" alt=""></div>{{ end }}
       <div>
         {{- with $authorList }}<p class="byline__name"><a href="{{ site.Params.about.linkedin }}" target="_blank" rel="noopener noreferrer">{{ delimit . ", " }}</a></p>{{ end }}
         {{- if not .Params.hideDate }}

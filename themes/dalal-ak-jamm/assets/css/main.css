@@ -215,7 +215,7 @@ main { padding-block: 1.5rem 4rem; }
 .article__title { font: 700 clamp(2.125rem, 6vw, 3.25rem)/1.07 var(--head); letter-spacing: -.02em; }
 .pillar-opinion .article__title { font-weight: 500; }
 .article__standfirst { margin: 1rem 0 0; font: 400 1.3125rem/1.4 var(--head); color: var(--ink-2); }
-.byline { display: flex; align-items: center; gap: .8rem; margin-top: 1.5rem; padding-block: 1rem; border-block: 1px solid var(--rule); }
+.byline { display: flex; align-items: center; gap: .8rem; margin-top: 1.5rem; padding-top: 1rem; padding-bottom: .5rem; border-top: 1px solid var(--rule); }
 .byline .avatar { width: 2.75rem; height: 2.75rem; font-size: 1.125rem; }
 .byline__name { margin: 0; font-size: .9375rem; font-weight: 600; }
 .byline__meta { display: flex; gap: 1rem; margin: 0; font-size: .8125rem; color: var(--ink-3); }
@@ -422,10 +422,9 @@ cat > layouts/_shortcodes/figure.html <<'EOF'
   align-items: center;
   flex-wrap: wrap;
   gap: .5rem;
-  padding: 1rem 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
-  margin: 1.5rem 0;
+  padding: .5rem 0;
+  border: 0;
+  margin: .75rem 0 1.25rem;
   font-size: .8125rem;
 }
 
