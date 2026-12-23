@@ -11,6 +11,18 @@ categories:
 description: "How Nigeria keeps selecting the wrong Ministers"
 image: "/images/article-image-2.webp"
 featured: false
+countries_in_focus:
+  - "Nigeria"
+  - "South Korea"
+  - "Taiwan"
+  - "Singapore"
+people_in_focus:
+  - "Taiwo Oyedele"
+  - "Wale Edun"
+  - "Park Chung-hee"
+  - "Lee Kuan Yew"
+  - "Chiang Kai-shek"
+
 ---
 Nigeria has a new finance minister. He is as brilliant as they come. That is not a problem.
 

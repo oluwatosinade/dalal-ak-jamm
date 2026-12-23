@@ -19,6 +19,13 @@ image_caption: a long empty street with a sky background. Stade d'Abidjan, stade
 image_credit: Marou Bamba
 image_credit_url: https://unsplash.com/photos/a-long-empty-street-with-a-sky-background-4j3PI4MF43A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText
 featured: true
+countries_in_focus:
+  - "Nigeria"
+  - "Ghana"
+  - "Togo"
+  - "Benin"
+  - "Côte d'Ivoire"
+
 ---
 ###### **THE SHORT VERSION**
 

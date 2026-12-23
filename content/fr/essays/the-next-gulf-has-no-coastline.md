@@ -19,6 +19,13 @@ description: >-
   pourraient contribuer à le construire.
 image: /images/article-image-1.webp
 featured: true
+countries_in_focus:
+  - "Nigeria"
+  - "Ghana"
+  - "Togo"
+  - "Bénin"
+  - "Côte d'Ivoire"
+
 ---
 
 ###### **EN BREF**

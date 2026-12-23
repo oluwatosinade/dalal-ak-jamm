@@ -13,6 +13,18 @@ categories:
 description: "Pourquoi le Nigeria continue de choisir les mauvais ministres"
 image: "/images/article-image-2.webp"
 featured: false
+countries_in_focus:
+  - "Nigeria"
+  - "Corée du Sud"
+  - "Taïwan"
+  - "Singapour"
+people_in_focus:
+  - "Taiwo Oyedele"
+  - "Wale Edun"
+  - "Park Chung-hee"
+  - "Lee Kuan Yew"
+  - "Chiang Kai-shek"
+
 ---
 
 Le Nigeria a un nouveau ministre des Finances. C'est un homme d'une intelligence remarquable. Ce n'est pas là le problème.
