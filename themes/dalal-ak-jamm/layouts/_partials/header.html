@@ -25,7 +25,7 @@
   <div class="wrap site-head__bar">
     <div class="site-head__id">
       <a class="site-head__name" href="{{ "/" | relLangURL }}">
-        {{- with site.Params.logo }}<img src="{{ . | relURL }}" alt="{{ site.Title }}" height="40">{{ else }}{{ site.Title }}{{ end -}}
+        {{- with site.Params.logo }}<img src="{{ . | relURL }}" alt="{{ site.Title }}">{{ else }}{{ site.Title }}{{ end -}}
       </a>
       {{- with site.Params.tagline }}<p class="site-head__tag">{{ . }}</p>{{ end }}
     </div>

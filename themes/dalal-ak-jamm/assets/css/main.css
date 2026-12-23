@@ -92,7 +92,13 @@ main { padding-block: 1.5rem 4rem; }
 }
 .site-head__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem .5rem; }
 .site-head__name { color: var(--link); text-decoration: none; font: 800 clamp(1.75rem, 5vw, 2.75rem)/1 var(--head); letter-spacing: -.025em; }
-.site-head__name img { height: 2.5rem; width: auto; }
+.site-head__name img {
+  display: block;
+  width: clamp(240px, 36vw, 360px);
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
 .site-head__tag { margin: .35rem 0 0; font-size: .9375rem; color: var(--ink-3); }
 
 .site-head__actions {

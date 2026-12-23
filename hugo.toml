@@ -46,6 +46,8 @@ enableRobotsTXT = true
   inlineCSS = false
   noindex = false
   socialImage = "/images/social-card.png"
+logo = "/images/brand/dalal-logo-new.svg"
+favicon = "/favicon.svg"
 
   [params.analytics]
     googleAnalyticsID = ""
