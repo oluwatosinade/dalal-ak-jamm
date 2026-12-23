@@ -4,11 +4,16 @@
       <p class="footer__name">{{ site.Title }}</p>
       <p class="footer__legal">{{ site.Params.copyright | default (printf "© %d %s" now.Year site.Title) | safeHTML }}</p>
     </div>
-    {{- with site.Menus.footer }}
-    <nav aria-label="{{ i18n "footer" }}"><ul class="footer__links">
-      {{- range . }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
-      <li><a href="#top">{{ i18n "backToTop" }}</a></li>
-    </ul></nav>
-    {{- end }}
+    <nav aria-label="{{ i18n "footer" }}">
+      <ul class="footer__links">
+        {{- with site.Menus.footer }}
+          {{- range . }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+          {{- end }}
+        {{- end }}
+        <li><a href="#cookie-preferences" onclick="klaro.show(undefined, true); return false;">{{ i18n "manageCookiePreferences" }}</a></li>
+        <li><a href="#top">{{ i18n "backToTop" }}</a></li>
+      </ul>
+    </nav>
   </div>
 </footer>

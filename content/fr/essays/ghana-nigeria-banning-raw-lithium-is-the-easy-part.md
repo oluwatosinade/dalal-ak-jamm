@@ -23,6 +23,12 @@ image_caption: Carrière à ciel ouvert à Mina de Lousas, Boticas, au Portugal
 image_credit: MiningWatch Portugal
 image_credit_url: https://unsplash.com/photos/a-large-truck-driving-down-a-dirt-road-YG0qc-e6hgg
 featured: true
+countries_in_focus:
+  - Ghana
+  - Nigeria
+  - Indonésie
+  - Chine
+  - Zimbabwe
 ---
 
 En juillet 2023, [le gouvernement ghanéen a officialisé sa politique relative aux minerais verts](https://www.bloomberg.com/news/articles/2023-08-07/ghana-approves-green-minerals-policy-to-tap-into-trillion-dollar-lithium-market), déclarant qu'aucun lithium extrait du pays ne pourrait en sortir sans avoir été transformé au préalable. Cette législation majeure s'inscrit dans une [nouvelle vague de mesures législatives africaines visant à imposer la transformation locale des ressources naturelles](https://borgenproject.org/banning-mineral-exports/), avec l'espoir de créer davantage d'emplois et, à terme, de soutenir une industrialisation durable. Le gisement d'Ewoyaa, situé dans la région centrale du Ghana, figure parmi [les plus importants gisements de lithium identifiés en Afrique](https://www.wrforum.org/news/ewoyaa-lithium-project/). Alors que son entrée en production commerciale se rapproche, le gouvernement central d'Accra entend faire de cette opportunité un point de départ. Le Nigeria avait déjà annoncé [des restrictions sur les exportations de lithium brut provenant de ses gisements de Kogi, Kwara et Nasarawa](https://tribuneonlineng.com/nigeria-will-no-longer-export-raw-minerals-without-local-processing-fg/). Pour les deux gouvernements ouest-africains, l'époque où leurs économies se limitaient à extraire les ressources tandis que d'autres en captaient la valeur ajoutée doit prendre fin.

@@ -106,6 +106,18 @@ content:
         description: Optional URL linking to the photographer or original image source.
 
 
+      - name: countries_in_focus
+        label: Countries in Focus
+        type: string
+        list: true
+        description: Countries discussed substantively in this essay.
+
+      - name: people_in_focus
+        label: People in Focus
+        type: string
+        list: true
+        description: People discussed substantively in this essay.
+
       - name: featured
         label: Featured article
         type: boolean

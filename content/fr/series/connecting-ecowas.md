@@ -9,6 +9,7 @@ type: page
 layout: single
 url: /fr/series/relier-la-cedeao/
 description: "Une série consacrée à l'intégration économique de l'Afrique de l'Ouest, aux infrastructures et à la question de leur propriété."
+weight: 10
 ---
 
 Depuis un siècle, l'Afrique de l'Ouest construit des villes tournées vers l'océan et des économies orientées vers l'extérieur. La CEDEAO avait promis un seul bloc, un seul marché et un espace sans frontières. Pourtant, les routes, les infrastructures de paiement et les institutions nécessaires pour concrétiser cette ambition restent à construire ou ne fonctionnent que de manière fragmentaire.

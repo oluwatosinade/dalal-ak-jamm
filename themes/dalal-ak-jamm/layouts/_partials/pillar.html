@@ -1,5 +1,5 @@
 {{- $p := lower (string (.Params.pillar | default .Section)) -}}
-{{- if not (in (slice "news" "opinion" "sport" "culture" "lifestyle" "economics" "trade" "industry" "political-economy") $p) -}}
+{{- if not (in (slice "news" "opinion" "sport" "culture" "lifestyle" "economics" "trade" "industry" "political-economy" "series" "about" "a-propos") $p) -}}
   {{- $p = "news" -}}
 {{- end -}}
 {{- return $p -}}

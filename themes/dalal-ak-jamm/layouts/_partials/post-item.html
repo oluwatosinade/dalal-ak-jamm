@@ -9,11 +9,13 @@
     {{- with $label }}<p class="item__label">{{ . }}</p>{{ end }}
     <h3 class="item__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
     {{- with $sub }}<p class="item__sub">{{ . | plainify | truncate 190 }}</p>{{ end }}
+    {{- if not .hideMeta }}
     <p class="item__meta">
       {{- with $authors }}<span class="item__author"><a href="{{ site.Params.about.linkedin }}" target="_blank" rel="noopener noreferrer">{{ delimit (cond (reflect.IsSlice .) . (slice .)) ", " }}</a></span>{{ end -}}
       <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format (site.Params.dateFormat | default "2 Jan 2006") }}</time>
       <span>{{ $p.ReadingTime }} {{ i18n "minRead" }}</span>
     </p>
+    {{- end }}
   </div>
   {{- if $p.Params.image }}
   <a class="item__thumb" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "image.html" (dict "page" $p "sizes" "(min-width: 740px) 160px, 112px") }}</a>

@@ -71,25 +71,9 @@
 
 {{ partial "structured-data.html" . }}
 
-{{- with site.Params.analytics.googleTagManagerID }}
-<script>
-(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','{{ . }}');
-</script>
-{{- else }}
-{{- with site.Params.analytics.googleAnalyticsID }}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '{{ . }}');
-</script>
-{{- end }}
-{{- end }}
+<link rel="stylesheet" href="{{ "vendor/klaro/klaro.min.css" | relURL }}">
+<script defer src="{{ "vendor/klaro/config.js" | relURL }}"></script>
+<script defer src="{{ "vendor/klaro/klaro-no-css.js" | relURL }}"></script>
 
 <link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/fraunces-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>

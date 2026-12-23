@@ -8,6 +8,7 @@ draft: false
 type: page
 layout: single
 description: "A series on West African economic integration, infrastructure and ownership."
+weight: 10
 ---
 West Africa has spent a century building cities that face the ocean and economies that point outwards. ECOWAS promised one bloc, one market and one zone without borders, yet the roads, the payment rails and the institutions needed to make that real are still unbuilt or built in pieces.
 

@@ -1,0 +1,19 @@
+{{- $latest := where site.RegularPages "Section" "essays" -}}
+{{- $latest = where $latest "Language.Lang" .Language.Lang -}}
+{{- $latest = where $latest "Permalink" "ne" .Permalink -}}
+{{- $latest = first 5 (sort $latest "Date" "desc") -}}
+
+{{- if $latest }}
+<section class="latest-articles" aria-labelledby="latest-articles-heading">
+  <h2 id="latest-articles-heading">{{ i18n "latestArticles" }}</h2>
+  <p class="latest-articles__intro">{{ i18n "latestArticlesIntro" }}</p>
+  <ol class="latest-articles__list">
+    {{- range $index, $page := $latest }}
+    <li>
+      <span class="latest-articles__number">{{ add $index 1 }}</span>
+      <a href="{{ $page.RelPermalink }}">{{ $page.LinkTitle }}</a>
+    </li>
+    {{- end }}
+  </ol>
+</section>
+{{- end }}

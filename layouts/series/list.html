@@ -4,12 +4,24 @@
   {{ with .Description }}<p>{{ . }}</p>{{ end }}
 </header>
 
-<ul class="terms">
-  {{- range .RegularPages.ByTitle }}
-  <li>
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+<ol class="series-grid">
+  {{- range $index, $series := .RegularPages.ByWeight }}
+  <li class="series-card">
+    <span class="series-card__number">{{ printf "%02d" (add $index 1) }}</span>
+
+    <h2 class="series-card__title">
+      <a href="{{ $series.RelPermalink }}">{{ $series.Title }}</a>
+    </h2>
+
+    {{ with $series.Description }}
+      <p class="series-card__description">{{ . }}</p>
+    {{ end }}
+
+    <a class="series-card__link" href="{{ $series.RelPermalink }}">
+      {{ if eq site.Language.Lang "fr" }}Découvrir la série{{ else }}Explore the series{{ end }}
+      <span aria-hidden="true">→</span>
+    </a>
   </li>
   {{- end }}
-</ul>
+</ol>
 {{ end }}

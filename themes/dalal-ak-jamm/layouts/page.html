@@ -1,12 +1,17 @@
 {{ define "main" }}
 {{- $pillar := partial "pillar.html" . -}}
 {{- $label := .Params.kicker | default (i18n (printf "pillar_%s" $pillar)) | default .CurrentSection.Title -}}
+{{- if eq .Section "series" -}}
+  {{- $label = .CurrentSection.Title -}}
+{{- else if in (slice "about" "a-propos") .Section -}}
+  {{- $label = site.Title -}}
+{{- end -}}
 {{- $authors := slice -}}
 {{- if not .Params.hideAuthor -}}
   {{- $authors = .Params.author | default site.Params.author -}}
 {{- end -}}
 {{- $authorList := slice -}}{{- with $authors }}{{ $authorList = cond (reflect.IsSlice .) . (slice .) }}{{ end -}}
-<article class="article pillar-{{ $pillar }}{{ if .Params.dropcap }} has-dropcap{{ end }}">
+<article class="article{{ if eq .Section "essays" }} essay-article{{ end }} pillar-{{ $pillar }}{{ if and (eq .Section "essays") (ne .Params.dropcap false) }} has-dropcap{{ end }}">
   <header class="article__head">
     {{- with $label }}<p class="article__label">{{ . }}</p>{{ end }}
     <h1 class="article__title">{{ .Title }}</h1>
@@ -21,7 +26,7 @@
       </p>
       {{- end }}
       {{- end }}
-    {{- if or (not .Params.hideAuthor) (not .Params.hideDate) }}
+    {{- if and (ne .Section "series") (or (not .Params.hideAuthor) (not .Params.hideDate)) }}
     <div class="byline">
       {{- with $authorList }}<div class="avatar" aria-hidden="true"><img src="{{ "images/avatar.png" | relURL }}" alt=""></div>{{ end }}
       <div>
@@ -59,7 +64,27 @@
   </figure>
   {{- end }}
 
+{{- if eq .Section "essays" }}
+  {{- $hasFocus := or .Params.countries_in_focus .Params.people_in_focus }}
+  <div class="essay-layout{{ if $hasFocus }} essay-layout--focus{{ end }}">
+    {{- if $hasFocus }}
+    <aside class="essay-sidebar essay-sidebar--left">
+      {{ partial "in-focus.html" . }}
+    </aside>
+    {{- end }}
+    <div class="essay-main">
+{{- end }}
+
   <div class="prose">{{ .Content }}</div>
+
+{{- if eq .Section "essays" }}
+    </div>
+    <aside class="essay-sidebar essay-sidebar--right">
+      {{ partial "latest-articles.html" . }}
+      {{ partial "subscribe.html" (dict "id" "subscribe-essay-side" "compact" true) }}
+    </aside>
+  </div>
+{{- end }}
 
   {{- if eq .Section "essays" }}{{ partial "share.html" . }}{{ end }}
 
@@ -70,7 +95,7 @@
       {{- if $seriesArticles }}
         <div class="items">
           {{- range sort $seriesArticles "Date" "desc" }}
-            {{ partial "post-item.html" (dict "page" .) }}
+            {{ partial "post-item.html" (dict "page" . "hideMeta" true) }}
           {{- end }}
         </div>
       {{- else }}
@@ -87,12 +112,25 @@
   </footer>
 </article>
 
-{{- $related := first 3 (site.RegularPages.Related .) }}
-{{- if $related }}
-<section class="more" aria-labelledby="more-h">
-  <h2 id="more-h">{{ i18n "keepReading" }}</h2>
-  <div class="items">{{ range $related }}{{ partial "post-item.html" (dict "page" .) }}{{ end }}</div>
-</section>
+{{- if eq .Section "essays" }}
+  {{- $related := where (site.RegularPages.Related .) "Section" "essays" }}
+  {{- $related = where $related "Language.Lang" .Language.Lang }}
+  {{- $related = where $related "Permalink" "ne" .Permalink }}
+
+  {{- $fallback := where (where site.RegularPages "Section" "essays") "Language.Lang" .Language.Lang }}
+  {{- $fallback = where $fallback "Permalink" "ne" .Permalink }}
+  {{- $related = first 3 (union $related (sort $fallback "Date" "desc")) }}
+
+  {{- if $related }}
+  <section class="more more--related" aria-labelledby="more-h">
+    <h2 id="more-h">{{ i18n "keepReading" }}</h2>
+    <div class="related-grid">
+      {{- range $related }}
+        {{ partial "post-item.html" (dict "page" . "hideMeta" true) }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
 {{- end }}
 
 
